@@ -52,6 +52,7 @@ wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
     builtin_ids = [ "btop", "gtk3", "gtk4", "helix", "hyprland", "qt", "starship", "wezterm" ]
+    community_ids = [ "hyprtoolkit" ]
 
 [wallpaper]
 directory = "/home/akogai/Pictures/wallpapers"
