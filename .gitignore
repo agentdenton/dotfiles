@@ -9,6 +9,9 @@ lazy-lock.json
 # rendered by noctalia's hyprland theme template
 config/hypr/noctalia.lua
 
+# rendered by noctalia's hyprtoolkit community template
+config/hypr/hyprtoolkit.conf
+
 # generated Fish state
 config/fish/conf.d/rustup.fish
 
