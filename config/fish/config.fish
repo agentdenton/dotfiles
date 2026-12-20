@@ -59,9 +59,6 @@ set -gx PATH "$HOME/.opencode/bin" $PATH
 alias lg lazygit
 alias ld lazydocker
 
-# alias hx helix
-alias zed zeditor
-
 alias cd z
 alias cdi zi
 
