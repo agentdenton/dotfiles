@@ -73,9 +73,9 @@ hl.config({
 
     misc = {
         vrr = 2,
-        -- honor activation requests (tray "Show", xdg-activation, X11
-        -- _NET_ACTIVE_WINDOW): switch to the window's workspace and focus it
-        focus_on_activate = true,
+        -- apps also request activation for new messages, which would switch
+        -- workspaces; only mark them urgent (exceptions: "tray-show" rules)
+        focus_on_activate = false,
         disable_hyprland_logo   = true,
         force_default_wallpaper = 0, -- noctalia draws the wallpaper
     },
@@ -140,6 +140,32 @@ hl.window_rule({
         class = [[^md\.obsidian\.Obsidian$]],
     },
     opacity = "0.95",
+})
+
+hl.window_rule({
+    name = "zed-opacity",
+    match = {
+        class = [[^dev\.zed\.Zed$]],
+    },
+    opacity = "0.95",
+})
+
+-- let the tray "Show" action switch to these windows and focus them
+hl.window_rule({
+    name = "tray-show-steam",
+    match = {
+        class = [[^steam$]],
+        title = [[^Steam$]],
+    },
+    focus_on_activate = true,
+})
+
+hl.window_rule({
+    name = "tray-show-protonvpn",
+    match = {
+        class = [[^(protonvpn-app|proton\.vpn\.app\.gtk)$]],
+    },
+    focus_on_activate = true,
 })
 
 ------------------------------------
