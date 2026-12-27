@@ -1,0 +1,16 @@
+[
+  {
+    "context": "Editor && vim_mode == helix_normal && extension == md",
+    "bindings": {
+      "space m": "markdown::OpenPreview"
+    }
+  },
+  {
+    "context": "MarkdownPreview",
+    "bindings": {
+      "space m": "markdown::CloseAndReturnToEditor",
+      "j": "markdown::ScrollDown",
+      "k": "markdown::ScrollUp"
+    }
+  }
+]
