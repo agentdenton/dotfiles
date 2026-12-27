@@ -1,0 +1,18 @@
+{
+  "zoom": 1.2000000476837158,
+  "sounds": {
+    "enabled": true
+  },
+  "font": "JetBrainsMono Nerd Font",
+  "font_size": 15.5,
+  "font_weight": 400,
+  "font_ligatures": false,
+  "terminal_rtl": false,
+  "terminal_line_height": 1.0,
+  "terminal_cell_width": 0.8500000238418579,
+  "terminal_scroll_speed": 1.0,
+  "ui_font": "JetBrainsMono Nerd Font",
+  "minimum_contrast": 1.0,
+  "appearance": "dark",
+  "theme": "noctalia"
+}
