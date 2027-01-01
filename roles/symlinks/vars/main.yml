@@ -23,6 +23,7 @@ dotfiles:
   - { name: noctalia/config.toml, dest: .config/noctalia/config.toml }
   - { name: herdr-app/keys.json, dest: .config/herdr-app/keys.json }
   - { name: herdr-app/settings.json, dest: .config/herdr-app/settings.json }
+  - { name: herdr-app/themes/catppuccin.json, dest: .config/herdr-app/themes/catppuccin.json }
   - { name: zed,           dest: .config/zed }
   - { name: opencode/opencode.json, dest: .config/opencode/opencode.json }
   - { name: opencode/tui.json, dest: .config/opencode/tui.json }

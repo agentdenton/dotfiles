@@ -68,6 +68,7 @@
     "ctrl-a shift-?": "app.help",
     "ctrl-a s": "app.settings",
     "ctrl-a w": "mod.open:picker",
+    "ctrl-a g": "mod.open:picker",
     "ctrl-a shift-n": "space.new",
     "ctrl-a shift-w": "space.rename",
     "ctrl-a shift-d": "space.close",
